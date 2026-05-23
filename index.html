@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nachtstad Roleplay - Staff Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigatie -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo-text">NACHTSTAD</span>
+            <span class="logo-sub">ROLEPLAY</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#regels">Regels</a></li>
+            <li><a href="#staff">Staff</a></li>
+            <li><a href="#solliciteer">Solliciteer</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">NACHTSTAD</h1>
+            <p class="hero-subtitle">ROLEPLAY</p>
+            <p class="hero-desc">De beste Nederlandse Roblox City Roleplay ervaring</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">60</span>
+                    <span class="stat-label">Max Spelers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">24/7</span>
+                    <span class="stat-label">Online</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">NL</span>
+                    <span class="stat-label">Nederlands</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="https://www.roblox.com/games/" class="btn btn-primary" target="_blank">Speel Nu</a>
+                <a href="https://discord.gg/nachtstad" class="btn btn-discord" target="_blank">Discord</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regels Section -->
+    <section id="regels" class="section">
+        <div class="container">
+            <h2 class="section-title">Serverregels</h2>
+            <p class="section-desc">Volg deze regels om een leuke ervaring voor iedereen te garanderen.</p>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-num">1</div>
+                    <h3>Respecteer iedereen</h3>
+                    <p>Wees respectvol naar alle spelers en staff. Geen pesten, discriminatie of toxisch gedrag.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">2</div>
+                    <h3>Geen RDM</h3>
+                    <p>Je mag niemand zonder geldige RP-reden aanvallen of vermoorden. Random Deathmatch is verboden.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">3</div>
+                    <h3>Geen VDM</h3>
+                    <p>Gebruik je voertuig niet als wapen om andere spelers te rammen. Vehicle Deathmatch is verboden.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">4</div>
+                    <h3>Blijf in je rol</h3>
+                    <p>Probeer altijd in je roleplay karakter te blijven. Geen OOC in RP-situaties.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">5</div>
+                    <h3>Luister naar Staff</h3>
+                    <p>Volg altijd de instructies van moderators en admins. Hun beslissing is definitief.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">6</div>
+                    <h3>Geen exploits</h3>
+                    <p>Cheaten, exploits, of ongeautoriseerde scripts zijn verboden. Directe permanente ban.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">7</div>
+                    <h3>Geen spam/reclame</h3>
+                    <p>Spam niet in de chat en maak geen reclame voor andere servers of games.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">8</div>
+                    <h3>Realistisch rijden</h3>
+                    <p>Rijd niet door gebouwen, over stoepen, of op onrealistische manieren.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">9</div>
+                    <h3>Nooddienstregels</h3>
+                    <p>Misbruik hulpdienstvoertuigen niet. Sirenes alleen bij echte noodgevallen.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">10</div>
+                    <h3>Nederlands spreken</h3>
+                    <p>De voertaal in Nachtstad is Nederlands. Communiceer altijd in het Nederlands.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">11</div>
+                    <h3>Geen FailRP</h3>
+                    <p>Doe geen onrealistische dingen zoals vliegen, door muren lopen, of trolling.</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-num">12</div>
+                    <h3>Heb plezier!</h3>
+                    <p>Het belangrijkste: geniet van de game en maak er een leuke ervaring van voor iedereen!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staff Section -->
+    <section id="staff" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Ons Team</h2>
+            <p class="section-desc">Het staff team dat Nachtstad draaiende houdt.</p>
+            <div class="staff-grid">
+                <div class="staff-card owner">
+                    <div class="staff-avatar">👑</div>
+                    <h3>Logan</h3>
+                    <span class="staff-role role-owner">Eigenaar</span>
+                    <p>Oprichter van Nachtstad Roleplay</p>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-avatar">⭐</div>
+                    <h3>Open Positie</h3>
+                    <span class="staff-role role-admin">Admin</span>
+                    <p>Solliciteer hieronder!</p>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-avatar">🛡️</div>
+                    <h3>Open Positie</h3>
+                    <span class="staff-role role-mod">Moderator</span>
+                    <p>Solliciteer hieronder!</p>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-avatar">🛡️</div>
+                    <h3>Open Positie</h3>
+                    <span class="staff-role role-mod">Moderator</span>
+                    <p>Solliciteer hieronder!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solliciteer Section -->
+    <section id="solliciteer" class="section">
+        <div class="container">
+            <h2 class="section-title">Solliciteer als Staff</h2>
+            <p class="section-desc">Wil jij het Nachtstad team versterken? Vul het formulier in!</p>
+            <div class="apply-form-container">
+                <form class="apply-form" id="applyForm">
+                    <div class="form-group">
+                        <label for="robloxName">Roblox Gebruikersnaam</label>
+                        <input type="text" id="robloxName" required placeholder="Jouw Roblox naam">
+                    </div>
+                    <div class="form-group">
+                        <label for="discordName">Discord Gebruikersnaam</label>
+                        <input type="text" id="discordName" required placeholder="naam#0000 of @naam">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Leeftijd</label>
+                        <input type="number" id="age" required min="12" max="99" placeholder="Jouw leeftijd">
+                    </div>
+                    <div class="form-group">
+                        <label for="position">Gewenste Positie</label>
+                        <select id="position" required>
+                            <option value="">Kies een positie...</option>
+                            <option value="moderator">Moderator</option>
+                            <option value="builder">Builder</option>
+                            <option value="scripter">Scripter</option>
+                            <option value="hulpdienst">Hulpdienst Leider</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">Ervaring</label>
+                        <textarea id="experience" required rows="3" placeholder="Beschrijf je ervaring met Roblox en/of staffwerk..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="motivation">Waarom wil je staff worden?</label>
+                        <textarea id="motivation" required rows="3" placeholder="Waarom wil je bij Nachtstad Roleplay werken?"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="availability">Beschikbaarheid per week</label>
+                        <select id="availability" required>
+                            <option value="">Kies...</option>
+                            <option value="1-5">1-5 uur</option>
+                            <option value="5-10">5-10 uur</option>
+                            <option value="10-20">10-20 uur</option>
+                            <option value="20+">20+ uur</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Verstuur Sollicitatie</button>
+                </form>
+                <div class="form-success" id="formSuccess" style="display:none;">
+                    <div class="success-icon">✅</div>
+                    <h3>Sollicitatie Verstuurd!</h3>
+                    <p>Bedankt voor je sollicitatie. We nemen zo snel mogelijk contact op via Discord.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">NACHTSTAD</span>
+                    <span class="logo-sub">ROLEPLAY</span>
+                    <p>&copy; 2026 Nachtstad Roleplay. Alle rechten voorbehouden.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links</h4>
+                    <a href="https://discord.gg/nachtstad" target="_blank">Discord</a>
+                    <a href="https://www.roblox.com/games/" target="_blank">Roblox Game</a>
+                    <a href="#regels">Regels</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="https://discord.gg/nachtstad" target="_blank">Discord Server</a>
+                    <a href="#solliciteer">Staff Worden</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
